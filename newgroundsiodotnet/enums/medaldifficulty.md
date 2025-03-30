@@ -1,0 +1,20 @@
+# MedalDifficulty
+
+Namespace: NewgroundsIODotNet.Enums
+
+```csharp
+public enum MedalDifficulty
+```
+
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [Enum](https://docs.microsoft.com/en-us/dotnet/api/system.enum) → [MedalDifficulty](./newgroundsiodotnet/enums/medaldifficulty)<br>
+Implements [IComparable](https://docs.microsoft.com/en-us/dotnet/api/system.icomparable), [ISpanFormattable](https://docs.microsoft.com/en-us/dotnet/api/system.ispanformattable), [IFormattable](https://docs.microsoft.com/en-us/dotnet/api/system.iformattable), [IConvertible](https://docs.microsoft.com/en-us/dotnet/api/system.iconvertible)
+
+## Fields
+
+| Name | Value | Description |
+| --- | --: | --- |
+| Easy | 1 |  |
+| Moderate | 2 |  |
+| Challenging | 3 |  |
+| Difficult | 4 |  |
+| Brutal | 5 |  |
