@@ -485,6 +485,27 @@ Whether to log this load in the stats.
 [ArgumentException](https://docs.microsoft.com/en-us/dotnet/api/system.argumentexception)<br>
 Thrown if the server returns unsuccessful.
 
+### **LoadStandardUrl(StandardLoaderType, Boolean)**
+
+Loads and opens a Loader URL.
+
+```csharp
+public void LoadStandardUrl(StandardLoaderType type, bool logStat)
+```
+
+#### Parameters
+
+`type` [StandardLoaderType](./newgroundsiodotnet.enums.standardloadertype)<br>
+The type of URL to open
+
+`logStat` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+Whether to log this load in the stats.
+
+#### Exceptions
+
+[ArgumentException](https://docs.microsoft.com/en-us/dotnet/api/system.argumentexception)<br>
+Thrown if the server returns unsuccessful.
+
 ### **LogEvent(String, Action&lt;EventLogEventResponse&gt;)**
 
 Logs an event with an ID as specified in your Referrals and Events page. Newgrounds.IO Documentation
