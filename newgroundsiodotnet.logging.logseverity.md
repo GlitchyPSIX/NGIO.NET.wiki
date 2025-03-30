@@ -15,7 +15,7 @@ Implements [IComparable](https://docs.microsoft.com/en-us/dotnet/api/system.icom
 
 | Name | Value | Description |
 | --- | --: | --- |
-| Info | 0 | A pat in the back. |
+| Info | 0 | A pat on the back. |
 | Warning | 1 | A pinch. |
 | Error | 2 | A slap on the face. |
 | Critical | 3 | A knockout. |
