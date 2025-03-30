@@ -8,7 +8,7 @@ Collection of icons for a user.
 public struct UserIcons
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [UserIcons](./newgroundsiodotnet.datamodels.usericons.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [UserIcons](./newgroundsiodotnet.datamodels.usericons)
 
 **Remarks:**
 

@@ -6,8 +6,8 @@ Namespace: NewgroundsIODotNet.Components.Responses.App
 public class AppStartSessionResponse : NewgroundsIODotNet.Components.Interfaces.INgioComponentResponse, NewgroundsIODotNet.Components.Interfaces.INgioSessionResponse
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AppStartSessionResponse](./newgroundsiodotnet.components.responses.app.appstartsessionresponse.md)<br>
-Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md), [INgioSessionResponse](./newgroundsiodotnet.components.interfaces.ingiosessionresponse.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AppStartSessionResponse](./newgroundsiodotnet.components.responses.app.appstartsessionresponse)<br>
+Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse), [INgioSessionResponse](./newgroundsiodotnet.components.interfaces.ingiosessionresponse)
 
 ## Properties
 

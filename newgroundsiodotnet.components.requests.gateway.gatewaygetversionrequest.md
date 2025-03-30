@@ -8,8 +8,8 @@ Request to get the version of the NG API Gateway.
 public class GatewayGetVersionRequest : NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GatewayGetVersionRequest](./newgroundsiodotnet.components.requests.gateway.gatewaygetversionrequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GatewayGetVersionRequest](./newgroundsiodotnet.components.requests.gateway.gatewaygetversionrequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)
 
 **Remarks:**
 

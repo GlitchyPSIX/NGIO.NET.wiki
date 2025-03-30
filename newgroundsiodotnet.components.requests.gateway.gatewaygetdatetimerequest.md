@@ -8,8 +8,8 @@ Request to get the date and time from NG.
 public class GatewayGetDateTimeRequest : NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GatewayGetDateTimeRequest](./newgroundsiodotnet.components.requests.gateway.gatewaygetdatetimerequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GatewayGetDateTimeRequest](./newgroundsiodotnet.components.requests.gateway.gatewaygetdatetimerequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)
 
 **Remarks:**
 

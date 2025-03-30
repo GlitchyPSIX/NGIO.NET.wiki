@@ -8,8 +8,8 @@ Request to get the Medal Score from the logged-in user.
 public class MedalGetMedalScoreRequest : NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [MedalGetMedalScoreRequest](./newgroundsiodotnet.components.requests.medal.medalgetmedalscorerequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [MedalGetMedalScoreRequest](./newgroundsiodotnet.components.requests.medal.medalgetmedalscorerequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)
 
 **Remarks:**
 

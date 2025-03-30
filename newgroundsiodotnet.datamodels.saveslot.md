@@ -8,7 +8,7 @@ Represents a Cloud Save slot.
 public struct SaveSlot
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [SaveSlot](./newgroundsiodotnet.datamodels.saveslot.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [SaveSlot](./newgroundsiodotnet.datamodels.saveslot)
 
 ## Properties
 

@@ -8,8 +8,8 @@ Request to get the current version of an app.
 public class AppGetCurrentVersionRequest : NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AppGetCurrentVersionRequest](./newgroundsiodotnet.components.requests.app.appgetcurrentversionrequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AppGetCurrentVersionRequest](./newgroundsiodotnet.components.requests.app.appgetcurrentversionrequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)
 
 ## Properties
 

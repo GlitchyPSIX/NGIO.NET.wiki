@@ -8,8 +8,8 @@ Request to get a list of Medals from the game.
 public class MedalListRequest : NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [MedalListRequest](./newgroundsiodotnet.components.requests.medal.medallistrequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [MedalListRequest](./newgroundsiodotnet.components.requests.medal.medallistrequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)
 
 ## Properties
 

@@ -8,8 +8,8 @@ Request that represents one of the many specific Loader URL types Newgrounds pro
 public class LoaderUrlRequest : NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LoaderUrlRequest](./newgroundsiodotnet.components.requests.loader.loaderurlrequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LoaderUrlRequest](./newgroundsiodotnet.components.requests.loader.loaderurlrequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)
 
 ## Properties
 
@@ -109,7 +109,7 @@ public LoaderUrlRequest(StandardLoaderType type, string host, bool logStat)
 
 #### Parameters
 
-`type` [StandardLoaderType](./newgroundsiodotnet.enums.standardloadertype.md)<br>
+`type` [StandardLoaderType](./newgroundsiodotnet.enums.standardloadertype)<br>
 
 `host` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 

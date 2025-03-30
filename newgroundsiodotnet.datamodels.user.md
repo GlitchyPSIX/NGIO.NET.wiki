@@ -8,7 +8,7 @@ Represents a user.
 public struct User
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [User](./newgroundsiodotnet.datamodels.user.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [User](./newgroundsiodotnet.datamodels.user)
 
 ## Properties
 
@@ -58,4 +58,4 @@ public UserIcons Icons { get; set; }
 
 #### Property Value
 
-[UserIcons](./newgroundsiodotnet.datamodels.usericons.md)<br>
+[UserIcons](./newgroundsiodotnet.datamodels.usericons)<br>

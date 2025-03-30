@@ -8,8 +8,8 @@ Response to a request for NG Gateway API's version.
 public class GatewayGetVersionResponse : NewgroundsIODotNet.Components.Interfaces.INgioComponentResponse
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GatewayGetVersionResponse](./newgroundsiodotnet.components.responses.gateway.gatewaygetversionresponse.md)<br>
-Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GatewayGetVersionResponse](./newgroundsiodotnet.components.responses.gateway.gatewaygetversionresponse)<br>
+Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)
 
 ## Properties
 

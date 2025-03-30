@@ -6,8 +6,8 @@ Namespace: NewgroundsIODotNet.Components.Responses.Medal
 public class MedalGetMedalScoreResponse : NewgroundsIODotNet.Components.Interfaces.INgioComponentResponse
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [MedalGetMedalScoreResponse](./newgroundsiodotnet.components.responses.medal.medalgetmedalscoreresponse.md)<br>
-Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [MedalGetMedalScoreResponse](./newgroundsiodotnet.components.responses.medal.medalgetmedalscoreresponse)<br>
+Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)
 
 ## Properties
 

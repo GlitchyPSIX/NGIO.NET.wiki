@@ -8,8 +8,8 @@ Response to getting the scores from a Scoreboard.
 public class ScoreBoardGetScoresResponse : NewgroundsIODotNet.Components.Interfaces.INgioComponentResponse
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ScoreBoardGetScoresResponse](./newgroundsiodotnet.components.responses.scoreboard.scoreboardgetscoresresponse.md)<br>
-Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ScoreBoardGetScoresResponse](./newgroundsiodotnet.components.responses.scoreboard.scoreboardgetscoresresponse)<br>
+Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)
 
 ## Properties
 
@@ -97,7 +97,7 @@ public ScoreBoardPeriod Period { get; }
 
 #### Property Value
 
-[ScoreBoardPeriod](./newgroundsiodotnet.enums.scoreboardperiod.md)<br>
+[ScoreBoardPeriod](./newgroundsiodotnet.enums.scoreboardperiod)<br>
 
 ### **Scores**
 
@@ -109,7 +109,7 @@ public Score[] Scores { get; }
 
 #### Property Value
 
-[Score[]](./newgroundsiodotnet.datamodels.score.md)<br>
+[Score[]](./newgroundsiodotnet.datamodels.score)<br>
 
 ### **Scoreboard**
 
@@ -121,7 +121,7 @@ public ScoreBoard Scoreboard { get; }
 
 #### Property Value
 
-[ScoreBoard](./newgroundsiodotnet.datamodels.scoreboard.md)<br>
+[ScoreBoard](./newgroundsiodotnet.datamodels.scoreboard)<br>
 
 ### **Social**
 
@@ -137,7 +137,7 @@ public bool Social { get; }
 
 ### **User**
 
-User that was considered for the [Social](./newgroundsiodotnet.components.responses.scoreboard.scoreboardgetscoresresponse.md#social) parameter.
+User that was considered for the [Social](./newgroundsiodotnet.components.responses.scoreboard.scoreboardgetscoresresponse#social) parameter.
 
 ```csharp
 public Nullable<User> User { get; }

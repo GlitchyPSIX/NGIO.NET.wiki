@@ -8,8 +8,8 @@ Request to post a score to a ScoreBoard.
 public class ScoreBoardPostScoreRequest : NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ScoreBoardPostScoreRequest](./newgroundsiodotnet.components.requests.scoreboard.scoreboardpostscorerequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ScoreBoardPostScoreRequest](./newgroundsiodotnet.components.requests.scoreboard.scoreboardpostscorerequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)
 
 ## Properties
 
@@ -141,7 +141,7 @@ public ScoreBoardPostScoreRequest(ScoreBoard board, int value, string tag)
 
 #### Parameters
 
-`board` [ScoreBoard](./newgroundsiodotnet.datamodels.scoreboard.md)<br>
+`board` [ScoreBoard](./newgroundsiodotnet.datamodels.scoreboard)<br>
 
 `value` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 

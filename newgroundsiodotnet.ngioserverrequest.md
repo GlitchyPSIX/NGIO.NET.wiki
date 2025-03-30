@@ -8,7 +8,7 @@ Don't instantiate this class directly. Let a NgioCommunicator implementation han
 public class NgioServerRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [NgioServerRequest](./newgroundsiodotnet.ngioserverrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [NgioServerRequest](./newgroundsiodotnet.ngioserverrequest)
 
 ## Properties
 
@@ -22,7 +22,7 @@ public SecurityLevel SecurityLevel { get; set; }
 
 #### Property Value
 
-[SecurityLevel](./newgroundsiodotnet.enums.securitylevel.md)<br>
+[SecurityLevel](./newgroundsiodotnet.enums.securitylevel)<br>
 
 ### **Secured**
 
@@ -50,7 +50,7 @@ public string AppId { get; }
 
 ### **ExecutedComponents**
 
-An Execute [(component request)](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md) object ,or array of one-or-more Execute objects.
+An Execute [(component request)](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest) object ,or array of one-or-more Execute objects.
 
 ```csharp
 public INgioComponentRequest[] ExecutedComponents { get; set; }
@@ -58,7 +58,7 @@ public INgioComponentRequest[] ExecutedComponents { get; set; }
 
 #### Property Value
 
-[INgioComponentRequest[]](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)<br>
+[INgioComponentRequest[]](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)<br>
 
 ### **SessionId**
 
@@ -86,7 +86,7 @@ public bool Debug { get; set; }
 
 ### **Echo**
 
-An optional value that will be returned, verbatim, in the [NgioServerResponse](./newgroundsiodotnet.ngioserverresponse.md) object.
+An optional value that will be returned, verbatim, in the [NgioServerResponse](./newgroundsiodotnet.ngioserverresponse) object.
 
 ```csharp
 public object Echo { get; set; }
@@ -106,6 +106,6 @@ public NgioServerRequest(NgioCommunicator communicator, Nullable<Session> forceS
 
 #### Parameters
 
-`communicator` [NgioCommunicator](./newgroundsiodotnet.ngiocommunicator.md)<br>
+`communicator` [NgioCommunicator](./newgroundsiodotnet.ngiocommunicator)<br>
 
 `forceSession` [Nullable&lt;Session&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.nullable-1)<br>

@@ -8,8 +8,8 @@ Pong.
 public class GatewayPingResponse : NewgroundsIODotNet.Components.Interfaces.INgioComponentResponse
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GatewayPingResponse](./newgroundsiodotnet.components.responses.gateway.gatewaypingresponse.md)<br>
-Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GatewayPingResponse](./newgroundsiodotnet.components.responses.gateway.gatewaypingresponse)<br>
+Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)
 
 ## Properties
 

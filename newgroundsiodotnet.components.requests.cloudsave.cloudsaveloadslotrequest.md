@@ -8,8 +8,8 @@ Request to load up a single Cloud Save slot.
 public class CloudSaveLoadSlotRequest : NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [CloudSaveLoadSlotRequest](./newgroundsiodotnet.components.requests.cloudsave.cloudsaveloadslotrequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [CloudSaveLoadSlotRequest](./newgroundsiodotnet.components.requests.cloudsave.cloudsaveloadslotrequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)
 
 ## Properties
 

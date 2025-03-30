@@ -8,8 +8,8 @@ Response from a host license check.
 public class AppGetHostLicenseResponse : NewgroundsIODotNet.Components.Interfaces.INgioComponentResponse
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AppGetHostLicenseResponse](./newgroundsiodotnet.components.responses.app.appgethostlicenseresponse.md)<br>
-Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AppGetHostLicenseResponse](./newgroundsiodotnet.components.responses.app.appgethostlicenseresponse)<br>
+Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)
 
 ## Properties
 

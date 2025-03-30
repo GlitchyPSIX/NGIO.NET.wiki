@@ -8,7 +8,7 @@ A cry of help from the server indicating something's wrong.
 public struct NgioServerError
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [NgioServerError](./newgroundsiodotnet.datamodels.ngioservererror.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [NgioServerError](./newgroundsiodotnet.datamodels.ngioservererror)
 
 ## Properties
 
@@ -30,7 +30,7 @@ public NgioErrorCode ErrorCode { get; }
 
 #### Property Value
 
-[NgioErrorCode](./newgroundsiodotnet.enums.ngioerrorcode.md)<br>
+[NgioErrorCode](./newgroundsiodotnet.enums.ngioerrorcode)<br>
 
 ### **Message**
 

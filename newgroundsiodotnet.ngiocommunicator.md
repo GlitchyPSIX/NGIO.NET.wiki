@@ -6,7 +6,7 @@ Namespace: NewgroundsIODotNet
 public abstract class NgioCommunicator
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [NgioCommunicator](./newgroundsiodotnet.ngiocommunicator.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [NgioCommunicator](./newgroundsiodotnet.ngiocommunicator)
 
 ## Fields
 
@@ -132,7 +132,7 @@ public ConnectionStatus ConnectionStatus { get; protected set; }
 
 #### Property Value
 
-[ConnectionStatus](./newgroundsiodotnet.enums.connectionstatus.md)<br>
+[ConnectionStatus](./newgroundsiodotnet.enums.connectionstatus)<br>
 
 ### **CurrentUser**
 
@@ -292,7 +292,7 @@ public bool HasUser { get; }
 
 ### **LastSuccessfulPing**
 
-Last time a [Gateway.ping](./newgroundsiodotnet.components.responses.gateway.gatewaypingresponse.md) or [App.checkSession](./newgroundsiodotnet.components.responses.app.appchecksessionresponse.md) request replies successfully.
+Last time a [Gateway.ping](./newgroundsiodotnet.components.responses.gateway.gatewaypingresponse) or [App.checkSession](./newgroundsiodotnet.components.responses.app.appchecksessionresponse) request replies successfully.
 
 ```csharp
 public DateTime LastSuccessfulPing { get; protected set; }
@@ -316,7 +316,7 @@ public DateTime LastExecution { get; protected set; }
 
 ### **LastScoresResult**
 
-Last scores fetched by the Communicator through [GetScoreboardScores](./newgroundsiodotnet.ngiocommunicator.md#getscoreboardscoresscoreboard-scoreboardperiod-int32-int32-boolean-string-actionscoreboardgetscoresresponse).
+Last scores fetched by the Communicator through [GetScoreboardScores](./newgroundsiodotnet.ngiocommunicator#getscoreboardscoresscoreboard-scoreboardperiod-int32-int32-boolean-string-actionscoreboardgetscoresresponse).
 
 ```csharp
 public Nullable<ValueTuple<Score[], ScoreBoardPeriod>> LastScoresResult { get; protected set; }
@@ -328,7 +328,7 @@ public Nullable<ValueTuple<Score[], ScoreBoardPeriod>> LastScoresResult { get; p
 
 ### **LastScorePosted**
 
-Last score posted through [PostScore](./newgroundsiodotnet.ngiocommunicator.md#postscorescoreboard-int32-string-actionnullablescore).
+Last score posted through [PostScore](./newgroundsiodotnet.ngiocommunicator#postscorescoreboard-int32-string-actionnullablescore).
 
 ```csharp
 public Nullable<Score> LastScorePosted { get; protected set; }
@@ -340,11 +340,11 @@ public Nullable<Score> LastScorePosted { get; protected set; }
 
 **Remarks:**
 
-NOTE:[User](./newgroundsiodotnet.datamodels.user.md) in this Score will always be null; assume it's the current player.
+NOTE:[User](./newgroundsiodotnet.datamodels.user) in this Score will always be null; assume it's the current player.
 
 ### **LastSlotSaved**
 
-Last save slot saved to through [SetSaveSlot](./newgroundsiodotnet.ngiocommunicator.md#setsaveslotsaveslot-string-actionnullablesaveslot).
+Last save slot saved to through [SetSaveSlot](./newgroundsiodotnet.ngiocommunicator#setsaveslotsaveslot-string-actionnullablesaveslot).
 
 ```csharp
 public Nullable<SaveSlot> LastSlotSaved { get; protected set; }
@@ -356,7 +356,7 @@ public Nullable<SaveSlot> LastSlotSaved { get; protected set; }
 
 ### **LastSlotLoaded**
 
-Last save slot that has been fetched data using [GetSaveSlotData](./newgroundsiodotnet.ngiocommunicator.md#getsaveslotdatasaveslot-actionstring).
+Last save slot that has been fetched data using [GetSaveSlotData](./newgroundsiodotnet.ngiocommunicator#getsaveslotdatasaveslot-actionstring).
 
 ```csharp
 public Nullable<SaveSlot> LastSlotLoaded { get; protected set; }
@@ -368,7 +368,7 @@ public Nullable<SaveSlot> LastSlotLoaded { get; protected set; }
 
 ### **LastUnlockedMedal**
 
-Last medal unlocked through [UnlockMedal](./newgroundsiodotnet.ngiocommunicator.md#unlockmedalmedal-actionmedal).
+Last medal unlocked through [UnlockMedal](./newgroundsiodotnet.ngiocommunicator#unlockmedalmedal-actionmedal).
 
 ```csharp
 public Nullable<Medal> LastUnlockedMedal { get; protected set; }
@@ -443,7 +443,7 @@ Message to log
 `context` [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
 Additional context to the log, such as an Exception or something of the sort.
 
-`severity` [LogSeverity](./newgroundsiodotnet.logging.logseverity.md)<br>
+`severity` [LogSeverity](./newgroundsiodotnet.logging.logseverity)<br>
 Severity of the log. How this is handled is dependent on the target platform.
 
 ### **GetMedal(Int32)**
@@ -474,7 +474,7 @@ public void UnlockMedal(Medal medal, Action<Medal> responseCallback)
 
 #### Parameters
 
-`medal` [Medal](./newgroundsiodotnet.datamodels.medal.md)<br>
+`medal` [Medal](./newgroundsiodotnet.datamodels.medal)<br>
 The Medal to unlock.
 
 `responseCallback` [Action&lt;Medal&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.action-1)<br>
@@ -514,7 +514,7 @@ public void SetSaveSlot(SaveSlot slot, string data, Action<Nullable<SaveSlot>> r
 
 #### Parameters
 
-`slot` [SaveSlot](./newgroundsiodotnet.datamodels.saveslot.md)<br>
+`slot` [SaveSlot](./newgroundsiodotnet.datamodels.saveslot)<br>
 Save Slot to save to.
 
 `data` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
@@ -533,7 +533,7 @@ public abstract void GetSaveSlotData(SaveSlot slot, Action<string> responseCallb
 
 #### Parameters
 
-`slot` [SaveSlot](./newgroundsiodotnet.datamodels.saveslot.md)<br>
+`slot` [SaveSlot](./newgroundsiodotnet.datamodels.saveslot)<br>
 The Save slot to get data from.
 
 `responseCallback` [Action&lt;String&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.action-1)<br>
@@ -553,7 +553,7 @@ public void LoadUrl(StandardLoaderType type, bool logStat)
 
 #### Parameters
 
-`type` [StandardLoaderType](./newgroundsiodotnet.enums.standardloadertype.md)<br>
+`type` [StandardLoaderType](./newgroundsiodotnet.enums.standardloadertype)<br>
 The kind of URL to get from Newgrounds
 
 `logStat` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
@@ -653,10 +653,10 @@ public void GetScoreboardScores(ScoreBoard scoreBoard, ScoreBoardPeriod period, 
 
 #### Parameters
 
-`scoreBoard` [ScoreBoard](./newgroundsiodotnet.datamodels.scoreboard.md)<br>
+`scoreBoard` [ScoreBoard](./newgroundsiodotnet.datamodels.scoreboard)<br>
 Scoreboard to get scores from
 
-`period` [ScoreBoardPeriod](./newgroundsiodotnet.enums.scoreboardperiod.md)<br>
+`period` [ScoreBoardPeriod](./newgroundsiodotnet.enums.scoreboardperiod)<br>
 Period from which to get scores
 
 `limit` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
@@ -684,7 +684,7 @@ public void PostScore(ScoreBoard scoreBoard, int amount, string tag, Action<Null
 
 #### Parameters
 
-`scoreBoard` [ScoreBoard](./newgroundsiodotnet.datamodels.scoreboard.md)<br>
+`scoreBoard` [ScoreBoard](./newgroundsiodotnet.datamodels.scoreboard)<br>
 
 `amount` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
@@ -844,7 +844,7 @@ public abstract void SendRequest(INgioComponentRequest[] components, Action<Ngio
 
 #### Parameters
 
-`components` [INgioComponentRequest[]](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)<br>
+`components` [INgioComponentRequest[]](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)<br>
 Components to send.
 
 `callback` [Action&lt;NgioServerResponse&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.action-1)<br>
@@ -863,7 +863,7 @@ public void SendRequest(INgioComponentRequest component, Action<NgioServerRespon
 
 #### Parameters
 
-`component` [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)<br>
+`component` [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)<br>
 Component to send.
 
 `callback` [Action&lt;NgioServerResponse&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.action-1)<br>
@@ -882,7 +882,7 @@ public abstract void SendSecureRequest(INgioComponentRequest component, Action<N
 
 #### Parameters
 
-`component` [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)<br>
+`component` [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)<br>
 Component to send.
 
 `callback` [Action&lt;NgioServerResponse&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.action-1)<br>
@@ -898,7 +898,7 @@ protected void ProcessResponse(NgioServerResponse response)
 
 #### Parameters
 
-`response` [NgioServerResponse](./newgroundsiodotnet.ngioserverresponse.md)<br>
+`response` [NgioServerResponse](./newgroundsiodotnet.ngioserverresponse)<br>
 The received response.
 
 ### **CheckForErrors(NgioServerResponse)**
@@ -909,7 +909,7 @@ protected void CheckForErrors(NgioServerResponse response)
 
 #### Parameters
 
-`response` [NgioServerResponse](./newgroundsiodotnet.ngioserverresponse.md)<br>
+`response` [NgioServerResponse](./newgroundsiodotnet.ngioserverresponse)<br>
 
 ### **HandleMedalListResponse(MedalListResponse)**
 
@@ -919,7 +919,7 @@ protected void HandleMedalListResponse(MedalListResponse response)
 
 #### Parameters
 
-`response` [MedalListResponse](./newgroundsiodotnet.components.responses.medal.medallistresponse.md)<br>
+`response` [MedalListResponse](./newgroundsiodotnet.components.responses.medal.medallistresponse)<br>
 
 ### **HandleSaveSlotsResponse(CloudSaveLoadSlotsResponse)**
 
@@ -929,7 +929,7 @@ protected void HandleSaveSlotsResponse(CloudSaveLoadSlotsResponse response)
 
 #### Parameters
 
-`response` [CloudSaveLoadSlotsResponse](./newgroundsiodotnet.components.responses.cloudsave.cloudsaveloadslotsresponse.md)<br>
+`response` [CloudSaveLoadSlotsResponse](./newgroundsiodotnet.components.responses.cloudsave.cloudsaveloadslotsresponse)<br>
 
 ### **HandleScoreboardListResponse(ScoreBoardGetBoardsResponse)**
 
@@ -939,7 +939,7 @@ protected void HandleScoreboardListResponse(ScoreBoardGetBoardsResponse response
 
 #### Parameters
 
-`response` [ScoreBoardGetBoardsResponse](./newgroundsiodotnet.components.responses.medal.scoreboardgetboardsresponse.md)<br>
+`response` [ScoreBoardGetBoardsResponse](./newgroundsiodotnet.components.responses.medal.scoreboardgetboardsresponse)<br>
 
 ### **HandleVersionCheckResponse(AppGetCurrentVersionResponse)**
 
@@ -949,7 +949,7 @@ protected void HandleVersionCheckResponse(AppGetCurrentVersionResponse response)
 
 #### Parameters
 
-`response` [AppGetCurrentVersionResponse](./newgroundsiodotnet.components.responses.app.appgetcurrentversionresponse.md)<br>
+`response` [AppGetCurrentVersionResponse](./newgroundsiodotnet.components.responses.app.appgetcurrentversionresponse)<br>
 
 ### **HandleHostCheckResponse(AppGetHostLicenseResponse)**
 
@@ -959,7 +959,7 @@ protected void HandleHostCheckResponse(AppGetHostLicenseResponse response)
 
 #### Parameters
 
-`response` [AppGetHostLicenseResponse](./newgroundsiodotnet.components.responses.app.appgethostlicenseresponse.md)<br>
+`response` [AppGetHostLicenseResponse](./newgroundsiodotnet.components.responses.app.appgethostlicenseresponse)<br>
 
 ### **ReceiveVersionCheck(NgioServerResponse)**
 
@@ -969,7 +969,7 @@ protected void ReceiveVersionCheck(NgioServerResponse resp)
 
 #### Parameters
 
-`resp` [NgioServerResponse](./newgroundsiodotnet.ngioserverresponse.md)<br>
+`resp` [NgioServerResponse](./newgroundsiodotnet.ngioserverresponse)<br>
 
 ### **PreloadData()**
 
@@ -985,7 +985,7 @@ protected void HandleSessionResponse(INgioSessionResponse sessionResponse)
 
 #### Parameters
 
-`sessionResponse` [INgioSessionResponse](./newgroundsiodotnet.components.interfaces.ingiosessionresponse.md)<br>
+`sessionResponse` [INgioSessionResponse](./newgroundsiodotnet.components.interfaces.ingiosessionresponse)<br>
 
 ### **OnCommunicationError()**
 

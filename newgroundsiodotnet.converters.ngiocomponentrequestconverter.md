@@ -8,7 +8,7 @@ Converts a Component Request to a suitable JSON using JSON.NET. Does not read JS
 public class NgioComponentRequestConverter : Newtonsoft.Json.JsonConverter`1[[NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest, NewgroundsIODotNet, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → JsonConverter → JsonConverter&lt;INgioComponentRequest&gt; → [NgioComponentRequestConverter](./newgroundsiodotnet.converters.ngiocomponentrequestconverter.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → JsonConverter → JsonConverter&lt;INgioComponentRequest&gt; → [NgioComponentRequestConverter](./newgroundsiodotnet.converters.ngiocomponentrequestconverter)
 
 ## Properties
 
@@ -52,7 +52,7 @@ public void WriteJson(JsonWriter writer, INgioComponentRequest value, JsonSerial
 
 `writer` JsonWriter<br>
 
-`value` [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)<br>
+`value` [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)<br>
 
 `serializer` JsonSerializer<br>
 
@@ -68,7 +68,7 @@ public INgioComponentRequest ReadJson(JsonReader reader, Type objectType, INgioC
 
 `objectType` [Type](https://docs.microsoft.com/en-us/dotnet/api/system.type)<br>
 
-`existingValue` [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)<br>
+`existingValue` [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)<br>
 
 `hasExistingValue` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
@@ -76,4 +76,4 @@ public INgioComponentRequest ReadJson(JsonReader reader, Type objectType, INgioC
 
 #### Returns
 
-[INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)<br>
+[INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)<br>

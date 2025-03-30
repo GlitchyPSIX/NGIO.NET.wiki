@@ -8,8 +8,8 @@ Response to any request that returns a single Cloud Save as data
 public class CloudSaveSlotResponse : NewgroundsIODotNet.Components.Interfaces.INgioComponentResponse
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [CloudSaveSlotResponse](./newgroundsiodotnet.components.responses.cloudsave.cloudsaveslotresponse.md)<br>
-Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [CloudSaveSlotResponse](./newgroundsiodotnet.components.responses.cloudsave.cloudsaveslotresponse)<br>
+Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)
 
 ## Properties
 
@@ -85,4 +85,4 @@ public SaveSlot Slot { get; }
 
 #### Property Value
 
-[SaveSlot](./newgroundsiodotnet.datamodels.saveslot.md)<br>
+[SaveSlot](./newgroundsiodotnet.datamodels.saveslot)<br>

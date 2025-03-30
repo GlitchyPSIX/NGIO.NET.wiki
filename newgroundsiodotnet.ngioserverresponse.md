@@ -6,7 +6,7 @@ Namespace: NewgroundsIODotNet
 public class NgioServerResponse
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [NgioServerResponse](./newgroundsiodotnet.ngioserverresponse.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [NgioServerResponse](./newgroundsiodotnet.ngioserverresponse)
 
 ## Properties
 
@@ -68,7 +68,7 @@ public INgioComponentResponse[] Results { get; set; }
 
 #### Property Value
 
-[INgioComponentResponse[]](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)<br>
+[INgioComponentResponse[]](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)<br>
 
 ### **ApiVersion**
 
@@ -98,7 +98,7 @@ public NgioServerResponse(string appId, bool success, Nullable<NgioServerError> 
 
 `echo` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
-`results` [INgioComponentResponse[]](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)<br>
+`results` [INgioComponentResponse[]](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)<br>
 
 `apiVersion` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 

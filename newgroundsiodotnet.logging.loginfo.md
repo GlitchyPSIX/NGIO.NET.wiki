@@ -8,7 +8,7 @@ Generic logging information to be handled by platform-specific logging.
 public struct LogInfo
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [LogInfo](./newgroundsiodotnet.logging.loginfo.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [LogInfo](./newgroundsiodotnet.logging.loginfo)
 
 ## Properties
 
@@ -34,7 +34,7 @@ public LogSeverity Severity { get; set; }
 
 #### Property Value
 
-[LogSeverity](./newgroundsiodotnet.logging.logseverity.md)<br>
+[LogSeverity](./newgroundsiodotnet.logging.logseverity)<br>
 
 ### **Context**
 

@@ -8,8 +8,8 @@ Request to obtain the ScoreBoards of the current game.
 public class ScoreBoardGetBoardsRequest : NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ScoreBoardGetBoardsRequest](./newgroundsiodotnet.components.requests.scoreboard.scoreboardgetboardsrequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ScoreBoardGetBoardsRequest](./newgroundsiodotnet.components.requests.scoreboard.scoreboardgetboardsrequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)
 
 **Remarks:**
 

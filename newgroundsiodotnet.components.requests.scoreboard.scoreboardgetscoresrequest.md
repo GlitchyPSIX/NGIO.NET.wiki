@@ -8,8 +8,8 @@ Request to get the Scores from a Scoreboard
 public class ScoreBoardGetScoresRequest : NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ScoreBoardGetScoresRequest](./newgroundsiodotnet.components.requests.scoreboard.scoreboardgetscoresrequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ScoreBoardGetScoresRequest](./newgroundsiodotnet.components.requests.scoreboard.scoreboardgetscoresrequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)
 
 ## Properties
 
@@ -99,7 +99,7 @@ public ScoreBoardPeriod Period { get; set; }
 
 #### Property Value
 
-[ScoreBoardPeriod](./newgroundsiodotnet.enums.scoreboardperiod.md)<br>
+[ScoreBoardPeriod](./newgroundsiodotnet.enums.scoreboardperiod)<br>
 
 ### **Skip**
 
@@ -185,7 +185,7 @@ public ScoreBoardGetScoresRequest(int id, string appId, int limit, ScoreBoardPer
 
 `limit` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
-`period` [ScoreBoardPeriod](./newgroundsiodotnet.enums.scoreboardperiod.md)<br>
+`period` [ScoreBoardPeriod](./newgroundsiodotnet.enums.scoreboardperiod)<br>
 
 `skip` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
@@ -203,13 +203,13 @@ public ScoreBoardGetScoresRequest(ScoreBoard board, string appId, int limit, Sco
 
 #### Parameters
 
-`board` [ScoreBoard](./newgroundsiodotnet.datamodels.scoreboard.md)<br>
+`board` [ScoreBoard](./newgroundsiodotnet.datamodels.scoreboard)<br>
 
 `appId` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 `limit` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
-`period` [ScoreBoardPeriod](./newgroundsiodotnet.enums.scoreboardperiod.md)<br>
+`period` [ScoreBoardPeriod](./newgroundsiodotnet.enums.scoreboardperiod)<br>
 
 `skip` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 

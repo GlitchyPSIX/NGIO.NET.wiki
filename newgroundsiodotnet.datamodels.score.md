@@ -8,8 +8,8 @@ Represents a singular score.
 public struct Score
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [Score](./newgroundsiodotnet.datamodels.score.md)<br>
-Attributes [IsReadOnlyAttribute](./system.runtime.compilerservices.isreadonlyattribute.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [Score](./newgroundsiodotnet.datamodels.score)<br>
+Attributes [IsReadOnlyAttribute](./system.runtime.compilerservices.isreadonlyattribute)
 
 ## Properties
 
@@ -77,7 +77,7 @@ Score(string formattedValue, string tag, int value, User user)
 
 `value` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
-`user` [User](./newgroundsiodotnet.datamodels.user.md)<br>
+`user` [User](./newgroundsiodotnet.datamodels.user)<br>
 
 ## Methods
 

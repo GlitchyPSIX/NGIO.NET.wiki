@@ -8,8 +8,8 @@ One Logging response to rule them all (they all have the same response.)
 public class EventLogEventResponse : NewgroundsIODotNet.Components.Interfaces.INgioComponentResponse
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [EventLogEventResponse](./newgroundsiodotnet.components.responses.event.eventlogeventresponse.md)<br>
-Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [EventLogEventResponse](./newgroundsiodotnet.components.responses.event.eventlogeventresponse)<br>
+Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)
 
 ## Properties
 

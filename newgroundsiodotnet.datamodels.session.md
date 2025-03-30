@@ -8,7 +8,7 @@ Represents a user's session.
 public struct Session
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [Session](./newgroundsiodotnet.datamodels.session.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [Session](./newgroundsiodotnet.datamodels.session)
 
 ## Properties
 

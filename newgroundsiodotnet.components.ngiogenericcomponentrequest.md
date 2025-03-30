@@ -6,8 +6,8 @@ Namespace: NewgroundsIODotNet.Components
 public struct NgioGenericComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [NgioGenericComponentRequest](./newgroundsiodotnet.components.ngiogenericcomponentrequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [NgioGenericComponentRequest](./newgroundsiodotnet.components.ngiogenericcomponentrequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)<br>
 Attributes JsonConverterAttribute
 
 ## Properties

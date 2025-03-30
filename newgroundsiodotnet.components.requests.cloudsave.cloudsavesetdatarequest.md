@@ -8,8 +8,8 @@ Request to save data to a Cloud Save slot.
 public class CloudSaveSetDataRequest : NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [CloudSaveSetDataRequest](./newgroundsiodotnet.components.requests.cloudsave.cloudsavesetdatarequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [CloudSaveSetDataRequest](./newgroundsiodotnet.components.requests.cloudsave.cloudsavesetdatarequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)
 
 ## Properties
 

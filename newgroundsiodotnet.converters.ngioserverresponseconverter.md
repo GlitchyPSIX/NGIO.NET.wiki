@@ -8,7 +8,7 @@ Converts a Response from JSON using JSON.NET. Does not write JSON.
 public class NgioServerResponseConverter : Newtonsoft.Json.JsonConverter`1[[NewgroundsIODotNet.NgioServerResponse, NewgroundsIODotNet, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → JsonConverter → JsonConverter&lt;NgioServerResponse&gt; → [NgioServerResponseConverter](./newgroundsiodotnet.converters.ngioserverresponseconverter.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → JsonConverter → JsonConverter&lt;NgioServerResponse&gt; → [NgioServerResponseConverter](./newgroundsiodotnet.converters.ngioserverresponseconverter)
 
 ## Properties
 
@@ -52,7 +52,7 @@ public void WriteJson(JsonWriter writer, NgioServerResponse value, JsonSerialize
 
 `writer` JsonWriter<br>
 
-`value` [NgioServerResponse](./newgroundsiodotnet.ngioserverresponse.md)<br>
+`value` [NgioServerResponse](./newgroundsiodotnet.ngioserverresponse)<br>
 
 `serializer` JsonSerializer<br>
 
@@ -68,7 +68,7 @@ public NgioServerResponse ReadJson(JsonReader reader, Type objectType, NgioServe
 
 `objectType` [Type](https://docs.microsoft.com/en-us/dotnet/api/system.type)<br>
 
-`existingValue` [NgioServerResponse](./newgroundsiodotnet.ngioserverresponse.md)<br>
+`existingValue` [NgioServerResponse](./newgroundsiodotnet.ngioserverresponse)<br>
 
 `hasExistingValue` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
@@ -76,4 +76,4 @@ public NgioServerResponse ReadJson(JsonReader reader, Type objectType, NgioServe
 
 #### Returns
 
-[NgioServerResponse](./newgroundsiodotnet.ngioserverresponse.md)<br>
+[NgioServerResponse](./newgroundsiodotnet.ngioserverresponse)<br>

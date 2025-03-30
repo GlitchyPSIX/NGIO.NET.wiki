@@ -8,8 +8,8 @@ Response to posting to a Scoreboard.
 public class ScoreBoardPostScoreResponse : NewgroundsIODotNet.Components.Interfaces.INgioComponentResponse
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ScoreBoardPostScoreResponse](./newgroundsiodotnet.components.responses.scoreboard.scoreboardpostscoreresponse.md)<br>
-Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ScoreBoardPostScoreResponse](./newgroundsiodotnet.components.responses.scoreboard.scoreboardpostscoreresponse)<br>
+Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)
 
 ## Properties
 
@@ -73,7 +73,7 @@ public Score Score { get; }
 
 #### Property Value
 
-[Score](./newgroundsiodotnet.datamodels.score.md)<br>
+[Score](./newgroundsiodotnet.datamodels.score)<br>
 
 ### **ScoreBoard**
 
@@ -85,4 +85,4 @@ public ScoreBoard ScoreBoard { get; }
 
 #### Property Value
 
-[ScoreBoard](./newgroundsiodotnet.datamodels.scoreboard.md)<br>
+[ScoreBoard](./newgroundsiodotnet.datamodels.scoreboard)<br>

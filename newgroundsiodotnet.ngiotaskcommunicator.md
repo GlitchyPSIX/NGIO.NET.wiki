@@ -8,7 +8,7 @@ Communicator implementation for use in Desktop/Task supported platforms (Windows
 public class NgioTaskCommunicator : NgioCommunicator
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [NgioCommunicator](./newgroundsiodotnet.ngiocommunicator.md) → [NgioTaskCommunicator](./newgroundsiodotnet.ngiotaskcommunicator.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [NgioCommunicator](./newgroundsiodotnet.ngiocommunicator) → [NgioTaskCommunicator](./newgroundsiodotnet.ngiotaskcommunicator)
 
 **Remarks:**
 
@@ -138,7 +138,7 @@ public ConnectionStatus ConnectionStatus { get; protected set; }
 
 #### Property Value
 
-[ConnectionStatus](./newgroundsiodotnet.enums.connectionstatus.md)<br>
+[ConnectionStatus](./newgroundsiodotnet.enums.connectionstatus)<br>
 
 ### **CurrentUser**
 
@@ -298,7 +298,7 @@ public bool HasUser { get; }
 
 ### **LastSuccessfulPing**
 
-Last time a [Gateway.ping](./newgroundsiodotnet.components.responses.gateway.gatewaypingresponse.md) or [App.checkSession](./newgroundsiodotnet.components.responses.app.appchecksessionresponse.md) request replies successfully.
+Last time a [Gateway.ping](./newgroundsiodotnet.components.responses.gateway.gatewaypingresponse) or [App.checkSession](./newgroundsiodotnet.components.responses.app.appchecksessionresponse) request replies successfully.
 
 ```csharp
 public DateTime LastSuccessfulPing { get; protected set; }
@@ -322,7 +322,7 @@ public DateTime LastExecution { get; protected set; }
 
 ### **LastScoresResult**
 
-Last scores fetched by the Communicator through [GetScoreboardScores](./newgroundsiodotnet.ngiocommunicator.md#getscoreboardscoresscoreboard-scoreboardperiod-int32-int32-boolean-string-actionscoreboardgetscoresresponse).
+Last scores fetched by the Communicator through [GetScoreboardScores](./newgroundsiodotnet.ngiocommunicator#getscoreboardscoresscoreboard-scoreboardperiod-int32-int32-boolean-string-actionscoreboardgetscoresresponse).
 
 ```csharp
 public Nullable<ValueTuple<Score[], ScoreBoardPeriod>> LastScoresResult { get; protected set; }
@@ -334,7 +334,7 @@ public Nullable<ValueTuple<Score[], ScoreBoardPeriod>> LastScoresResult { get; p
 
 ### **LastScorePosted**
 
-Last score posted through [PostScore](./newgroundsiodotnet.ngiocommunicator.md#postscorescoreboard-int32-string-actionnullablescore).
+Last score posted through [PostScore](./newgroundsiodotnet.ngiocommunicator#postscorescoreboard-int32-string-actionnullablescore).
 
 ```csharp
 public Nullable<Score> LastScorePosted { get; protected set; }
@@ -346,11 +346,11 @@ public Nullable<Score> LastScorePosted { get; protected set; }
 
 **Remarks:**
 
-NOTE:[User](./newgroundsiodotnet.datamodels.user.md) in this Score will always be null; assume it's the current player.
+NOTE:[User](./newgroundsiodotnet.datamodels.user) in this Score will always be null; assume it's the current player.
 
 ### **LastSlotSaved**
 
-Last save slot saved to through [SetSaveSlot](./newgroundsiodotnet.ngiocommunicator.md#setsaveslotsaveslot-string-actionnullablesaveslot).
+Last save slot saved to through [SetSaveSlot](./newgroundsiodotnet.ngiocommunicator#setsaveslotsaveslot-string-actionnullablesaveslot).
 
 ```csharp
 public Nullable<SaveSlot> LastSlotSaved { get; protected set; }
@@ -362,7 +362,7 @@ public Nullable<SaveSlot> LastSlotSaved { get; protected set; }
 
 ### **LastSlotLoaded**
 
-Last save slot that has been fetched data using [GetSaveSlotData](./newgroundsiodotnet.ngiocommunicator.md#getsaveslotdatasaveslot-actionstring).
+Last save slot that has been fetched data using [GetSaveSlotData](./newgroundsiodotnet.ngiocommunicator#getsaveslotdatasaveslot-actionstring).
 
 ```csharp
 public Nullable<SaveSlot> LastSlotLoaded { get; protected set; }
@@ -374,7 +374,7 @@ public Nullable<SaveSlot> LastSlotLoaded { get; protected set; }
 
 ### **LastUnlockedMedal**
 
-Last medal unlocked through [UnlockMedal](./newgroundsiodotnet.ngiocommunicator.md#unlockmedalmedal-actionmedal).
+Last medal unlocked through [UnlockMedal](./newgroundsiodotnet.ngiocommunicator#unlockmedalmedal-actionmedal).
 
 ```csharp
 public Nullable<Medal> LastUnlockedMedal { get; protected set; }
@@ -435,7 +435,7 @@ public void GetSaveSlotData(SaveSlot slot, Action<string> responseCallback)
 
 #### Parameters
 
-`slot` [SaveSlot](./newgroundsiodotnet.datamodels.saveslot.md)<br>
+`slot` [SaveSlot](./newgroundsiodotnet.datamodels.saveslot)<br>
 The Save Slot from which to get data.
 
 `responseCallback` [Action&lt;String&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.action-1)<br>
@@ -455,7 +455,7 @@ public Task<string> GetSaveSlotDataAsync(SaveSlot slot)
 
 #### Parameters
 
-`slot` [SaveSlot](./newgroundsiodotnet.datamodels.saveslot.md)<br>
+`slot` [SaveSlot](./newgroundsiodotnet.datamodels.saveslot)<br>
 The Save Slot from which to get data.
 
 #### Returns
@@ -515,7 +515,7 @@ public void SendRequest(INgioComponentRequest[] components, Action<NgioServerRes
 
 #### Parameters
 
-`components` [INgioComponentRequest[]](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)<br>
+`components` [INgioComponentRequest[]](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)<br>
 
 `callback` [Action&lt;NgioServerResponse&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.action-1)<br>
 
@@ -529,7 +529,7 @@ public void SendSecureRequest(INgioComponentRequest component, Action<NgioServer
 
 #### Parameters
 
-`component` [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)<br>
+`component` [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)<br>
 
 `callback` [Action&lt;NgioServerResponse&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.action-1)<br>
 
@@ -541,7 +541,7 @@ public Task<NgioServerResponse> SendRequestAsync(INgioComponentRequest[] compone
 
 #### Parameters
 
-`components` [INgioComponentRequest[]](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)<br>
+`components` [INgioComponentRequest[]](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)<br>
 
 `forceSession` [Nullable&lt;Session&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.nullable-1)<br>
 
@@ -557,7 +557,7 @@ public Task<NgioServerResponse> SendSecureRequestAsync(INgioComponentRequest com
 
 #### Parameters
 
-`component` [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)<br>
+`component` [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)<br>
 
 #### Returns
 

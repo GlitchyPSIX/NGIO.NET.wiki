@@ -8,8 +8,8 @@ Request to check if a host has permission to run the game.
 public class AppGetHostLicenseRequest : NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AppGetHostLicenseRequest](./newgroundsiodotnet.components.requests.app.appgethostlicenserequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AppGetHostLicenseRequest](./newgroundsiodotnet.components.requests.app.appgethostlicenserequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)
 
 ## Properties
 

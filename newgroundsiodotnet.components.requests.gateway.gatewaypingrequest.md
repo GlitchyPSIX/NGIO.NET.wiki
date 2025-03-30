@@ -8,8 +8,8 @@ The humble ping request.
 public class GatewayPingRequest : NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GatewayPingRequest](./newgroundsiodotnet.components.requests.gateway.gatewaypingrequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GatewayPingRequest](./newgroundsiodotnet.components.requests.gateway.gatewaypingrequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)
 
 **Remarks:**
 

@@ -8,8 +8,8 @@ Response to a request to get a list of Medals.
 public class MedalListResponse : NewgroundsIODotNet.Components.Interfaces.INgioComponentResponse
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [MedalListResponse](./newgroundsiodotnet.components.responses.medal.medallistresponse.md)<br>
-Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [MedalListResponse](./newgroundsiodotnet.components.responses.medal.medallistresponse)<br>
+Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)
 
 ## Properties
 
@@ -85,4 +85,4 @@ public Medal[] Medals { get; }
 
 #### Property Value
 
-[Medal[]](./newgroundsiodotnet.datamodels.medal.md)<br>
+[Medal[]](./newgroundsiodotnet.datamodels.medal)<br>

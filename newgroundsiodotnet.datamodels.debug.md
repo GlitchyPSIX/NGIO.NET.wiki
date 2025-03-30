@@ -8,7 +8,7 @@ Newgrounds.IO Debug object.
 public struct Debug
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [Debug](./newgroundsiodotnet.datamodels.debug.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [Debug](./newgroundsiodotnet.datamodels.debug)
 
 ## Properties
 

@@ -8,8 +8,8 @@ Response to a request to get the date and time from the server.
 public class GatewayGetDateTimeResponse : NewgroundsIODotNet.Components.Interfaces.INgioComponentResponse
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GatewayGetDateTimeResponse](./newgroundsiodotnet.components.responses.gateway.gatewaygetdatetimeresponse.md)<br>
-Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GatewayGetDateTimeResponse](./newgroundsiodotnet.components.responses.gateway.gatewaygetdatetimeresponse)<br>
+Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)
 
 ## Properties
 

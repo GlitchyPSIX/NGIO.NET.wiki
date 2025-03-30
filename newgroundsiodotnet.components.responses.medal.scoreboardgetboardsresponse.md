@@ -8,8 +8,8 @@ Response to a request to get the Scoreboards of the game.
 public class ScoreBoardGetBoardsResponse : NewgroundsIODotNet.Components.Interfaces.INgioComponentResponse
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ScoreBoardGetBoardsResponse](./newgroundsiodotnet.components.responses.medal.scoreboardgetboardsresponse.md)<br>
-Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ScoreBoardGetBoardsResponse](./newgroundsiodotnet.components.responses.medal.scoreboardgetboardsresponse)<br>
+Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)
 
 ## Properties
 
@@ -73,4 +73,4 @@ public ScoreBoard[] ScoreBoards { get; }
 
 #### Property Value
 
-[ScoreBoard[]](./newgroundsiodotnet.datamodels.scoreboard.md)<br>
+[ScoreBoard[]](./newgroundsiodotnet.datamodels.scoreboard)<br>

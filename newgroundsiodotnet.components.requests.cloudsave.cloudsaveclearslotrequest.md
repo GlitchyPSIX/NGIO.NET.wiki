@@ -8,8 +8,8 @@ Request to empty a Cloud Save slot.
 public class CloudSaveClearSlotRequest : NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [CloudSaveClearSlotRequest](./newgroundsiodotnet.components.requests.cloudsave.cloudsaveclearslotrequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [CloudSaveClearSlotRequest](./newgroundsiodotnet.components.requests.cloudsave.cloudsaveclearslotrequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)
 
 ## Properties
 

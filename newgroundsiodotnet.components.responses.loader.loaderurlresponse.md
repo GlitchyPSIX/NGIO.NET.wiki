@@ -8,8 +8,8 @@ One Loader URL response to rule them all (they all have the same response.)
 public class LoaderUrlResponse : NewgroundsIODotNet.Components.Interfaces.INgioComponentResponse
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LoaderUrlResponse](./newgroundsiodotnet.components.responses.loader.loaderurlresponse.md)<br>
-Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LoaderUrlResponse](./newgroundsiodotnet.components.responses.loader.loaderurlresponse)<br>
+Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)
 
 ## Properties
 

@@ -8,8 +8,8 @@ Request for a Session to be checked against NG's servers.
 public class AppCheckSessionRequest : NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AppCheckSessionRequest](./newgroundsiodotnet.components.requests.app.appchecksessionrequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AppCheckSessionRequest](./newgroundsiodotnet.components.requests.app.appchecksessionrequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)
 
 ## Properties
 

@@ -8,7 +8,7 @@ Newgrounds Medal.
 public struct Medal
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [Medal](./newgroundsiodotnet.datamodels.medal.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [Medal](./newgroundsiodotnet.datamodels.medal)
 
 ## Properties
 
@@ -34,7 +34,7 @@ public MedalDifficulty Difficulty { get; }
 
 #### Property Value
 
-[MedalDifficulty](./newgroundsiodotnet.enums.medaldifficulty.md)<br>
+[MedalDifficulty](./newgroundsiodotnet.enums.medaldifficulty)<br>
 
 ### **MedalIcon**
 
@@ -120,7 +120,7 @@ Medal(string description, MedalDifficulty difficulty, string medalIcon, int id, 
 
 `description` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
-`difficulty` [MedalDifficulty](./newgroundsiodotnet.enums.medaldifficulty.md)<br>
+`difficulty` [MedalDifficulty](./newgroundsiodotnet.enums.medaldifficulty)<br>
 
 `medalIcon` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 

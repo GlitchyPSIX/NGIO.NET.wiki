@@ -8,8 +8,8 @@ Response to a request to unlock a Medal.
 public class MedalUnlockResponse : NewgroundsIODotNet.Components.Interfaces.INgioComponentResponse
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [MedalUnlockResponse](./newgroundsiodotnet.components.responses.medal.medalunlockresponse.md)<br>
-Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [MedalUnlockResponse](./newgroundsiodotnet.components.responses.medal.medalunlockresponse)<br>
+Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)
 
 ## Properties
 
@@ -77,7 +77,7 @@ public int MedalScore { get; }
 
 ### **Medal**
 
-The [Medal](./newgroundsiodotnet.datamodels.medal.md) that was unlocked.
+The [Medal](./newgroundsiodotnet.datamodels.medal) that was unlocked.
 
 ```csharp
 public Medal Medal { get; }
@@ -85,4 +85,4 @@ public Medal Medal { get; }
 
 #### Property Value
 
-[Medal](./newgroundsiodotnet.datamodels.medal.md)<br>
+[Medal](./newgroundsiodotnet.datamodels.medal)<br>

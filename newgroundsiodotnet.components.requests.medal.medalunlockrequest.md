@@ -6,8 +6,8 @@ Namespace: NewgroundsIODotNet.Components.Requests.Medal
 public class MedalUnlockRequest : NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [MedalUnlockRequest](./newgroundsiodotnet.components.requests.medal.medalunlockrequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [MedalUnlockRequest](./newgroundsiodotnet.components.requests.medal.medalunlockrequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)
 
 ## Properties
 

@@ -8,7 +8,7 @@ This Converter encrypts the Execute components of the request if Secure is enabl
 public class NgioSecureRequestConverter : Newtonsoft.Json.JsonConverter`1[[NewgroundsIODotNet.NgioServerRequest, NewgroundsIODotNet, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → JsonConverter → JsonConverter&lt;NgioServerRequest&gt; → [NgioSecureRequestConverter](./newgroundsiodotnet.converters.ngiosecurerequestconverter.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → JsonConverter → JsonConverter&lt;NgioServerRequest&gt; → [NgioSecureRequestConverter](./newgroundsiodotnet.converters.ngiosecurerequestconverter)
 
 ## Properties
 
@@ -62,7 +62,7 @@ public void WriteJson(JsonWriter writer, NgioServerRequest value, JsonSerializer
 
 `writer` JsonWriter<br>
 
-`value` [NgioServerRequest](./newgroundsiodotnet.ngioserverrequest.md)<br>
+`value` [NgioServerRequest](./newgroundsiodotnet.ngioserverrequest)<br>
 
 `serializer` JsonSerializer<br>
 
@@ -78,7 +78,7 @@ public NgioServerRequest ReadJson(JsonReader reader, Type objectType, NgioServer
 
 `objectType` [Type](https://docs.microsoft.com/en-us/dotnet/api/system.type)<br>
 
-`existingValue` [NgioServerRequest](./newgroundsiodotnet.ngioserverrequest.md)<br>
+`existingValue` [NgioServerRequest](./newgroundsiodotnet.ngioserverrequest)<br>
 
 `hasExistingValue` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
@@ -86,4 +86,4 @@ public NgioServerRequest ReadJson(JsonReader reader, Type objectType, NgioServer
 
 #### Returns
 
-[NgioServerRequest](./newgroundsiodotnet.ngioserverrequest.md)<br>
+[NgioServerRequest](./newgroundsiodotnet.ngioserverrequest)<br>

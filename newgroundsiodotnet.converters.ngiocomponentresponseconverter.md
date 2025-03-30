@@ -8,7 +8,7 @@ Converts a Component Response from JSON using JSON.NET. Does not write JSON.
 public class NgioComponentResponseConverter : Newtonsoft.Json.JsonConverter`1[[NewgroundsIODotNet.Components.Interfaces.INgioComponentResponse, NewgroundsIODotNet, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → JsonConverter → JsonConverter&lt;INgioComponentResponse&gt; → [NgioComponentResponseConverter](./newgroundsiodotnet.converters.ngiocomponentresponseconverter.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → JsonConverter → JsonConverter&lt;INgioComponentResponse&gt; → [NgioComponentResponseConverter](./newgroundsiodotnet.converters.ngiocomponentresponseconverter)
 
 ## Properties
 
@@ -52,7 +52,7 @@ public void WriteJson(JsonWriter writer, INgioComponentResponse value, JsonSeria
 
 `writer` JsonWriter<br>
 
-`value` [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)<br>
+`value` [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)<br>
 
 `serializer` JsonSerializer<br>
 
@@ -68,7 +68,7 @@ public INgioComponentResponse ReadJson(JsonReader reader, Type objectType, INgio
 
 `objectType` [Type](https://docs.microsoft.com/en-us/dotnet/api/system.type)<br>
 
-`existingValue` [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)<br>
+`existingValue` [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)<br>
 
 `hasExistingValue` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
@@ -76,4 +76,4 @@ public INgioComponentResponse ReadJson(JsonReader reader, Type objectType, INgio
 
 #### Returns
 
-[INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)<br>
+[INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)<br>

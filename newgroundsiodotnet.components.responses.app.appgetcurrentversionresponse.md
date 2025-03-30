@@ -8,8 +8,8 @@ Response from a game version check.
 public class AppGetCurrentVersionResponse : NewgroundsIODotNet.Components.Interfaces.INgioComponentResponse
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AppGetCurrentVersionResponse](./newgroundsiodotnet.components.responses.app.appgetcurrentversionresponse.md)<br>
-Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AppGetCurrentVersionResponse](./newgroundsiodotnet.components.responses.app.appgetcurrentversionresponse)<br>
+Implements [INgioComponentResponse](./newgroundsiodotnet.components.interfaces.ingiocomponentresponse)
 
 ## Properties
 

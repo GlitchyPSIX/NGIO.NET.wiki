@@ -8,8 +8,8 @@ Request to execute a Referral component request.
 public class LoaderReferralUrlRequest : NewgroundsIODotNet.Components.Interfaces.INgioComponentRequest
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LoaderReferralUrlRequest](./newgroundsiodotnet.components.requests.loader.loaderreferralurlrequest.md)<br>
-Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LoaderReferralUrlRequest](./newgroundsiodotnet.components.requests.loader.loaderreferralurlrequest)<br>
+Implements [INgioComponentRequest](./newgroundsiodotnet.components.interfaces.ingiocomponentrequest)
 
 ## Properties
 

@@ -8,8 +8,8 @@ Represents a ScoreBoard, the container for scores.
 public struct ScoreBoard
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [ScoreBoard](./newgroundsiodotnet.datamodels.scoreboard.md)<br>
-Attributes [IsReadOnlyAttribute](./system.runtime.compilerservices.isreadonlyattribute.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [ScoreBoard](./newgroundsiodotnet.datamodels.scoreboard)<br>
+Attributes [IsReadOnlyAttribute](./system.runtime.compilerservices.isreadonlyattribute)
 
 ## Properties
 
